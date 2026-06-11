@@ -21,7 +21,6 @@ public class AgentBridge : MonoBehaviour
     public void SetBoundingBoxes(NativeArray<RenderedObjectInfo> infos)
     {
         currentBoundingBoxes.Clear();
-        Debug.Log($"[Dhanuja] ID: {infos}");
         foreach (var info in infos)
         {
             var box = new BoundingBoxValue
