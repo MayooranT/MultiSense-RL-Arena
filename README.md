@@ -15,13 +15,12 @@ MultiSense-RL Arena is a reinforcement learning framework for multi-sensor edge-
 ### 📂 Code
 
 Relevant Server code and weight files are  available at:  
-link1: https://smu-my.sharepoint.com/:f:/r/personal/dhanujaw_2020_phdcs_smu_edu_sg/Documents/MultiSense-RL-Arena?csf=1&web=1&e=HoaoCl
-link2: https://drive.google.com/drive/folders/1vOz4xqP-m9lR-uRhDuOmA3XicrHNnHg_?usp=sharing
+ https://drive.google.com/drive/folders/1vOz4xqP-m9lR-uRhDuOmA3XicrHNnHg_?usp=sharing
 
 
 ## Pre Installation
 ```bash
-git clone https://github.com/dhanujatw-cell/MultiSense-RL-Arena.git
+git clone <This Repo>
 cd MultiSense-RL-Arena
 pip install -r requirements.txt
 ```
